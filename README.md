@@ -19,7 +19,7 @@ A simple React-based timer application built with Vite and styled with Tailwind 
 
 1. Clone the repository:
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/Shashankavvaru-hub/Timer_App.git
    cd timerapp
    ```
 
